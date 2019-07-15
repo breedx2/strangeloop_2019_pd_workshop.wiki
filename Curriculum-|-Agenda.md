@@ -10,6 +10,9 @@ StrangeLoop 2019 Pd Workshop
 
 * UI is modal
 * Enable audio
+* 2 types of signals:
+  * audio signals
+  * control signals
 
 # Halp!
 
