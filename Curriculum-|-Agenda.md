@@ -12,3 +12,7 @@ StrangeLoop 2019 Pd Workshop
 * Enable audio
 
 # Halp!
+
+# Build an oscillator
+
+* [osc]
