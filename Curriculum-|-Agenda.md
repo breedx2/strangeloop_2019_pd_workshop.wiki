@@ -8,8 +8,9 @@ StrangeLoop 2019 Pd Workshop
 
 # Pd basics
 
-* UI is modal
 * Enable audio
+* UI is modal
+* gui/widgets
 * 2 types of signals:
   * audio signals
   * control signals
@@ -19,3 +20,13 @@ StrangeLoop 2019 Pd Workshop
 # Build an oscillator
 
 * [osc]
+
+# Unsorted | WIP
+* messages
+* inlet/outlet
+* order of outlets
+* spigot
+* route
+* delay
+* vline~
+* subpatches / abstractions / dekken
